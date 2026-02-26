@@ -1,0 +1,54 @@
+<!-- =========================
+     reservations.html (FULLY EDITED)
+     Chapter 8 form + viewport + rubric nav
+     ========================= -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="Make a reservation at Pacific Trails Resort—select dates, contact information, and special requests." name="description"/>
+<title>Pacific Trails Resort :: Reservations</title>
+<link href="pacific.css" rel="stylesheet"/>
+</head>
+<body>
+<div id="wrapper">
+<header>
+<h1><a href="index.html">Pacific Trails Resort</a></h1>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="yurts.html">Yurts</a></li>
+<li><a href="activities.html">Activities</a></li>
+<li><a href="reservations.html">Reservations</a></li>
+</ul>
+</nav>
+<main>
+<h2>Reservations</h2>
+<p>Required fields are marked with an asterisk *.</p>
+<form action="https://webdevbasics.net/scripts/pacific.php" method="post">
+<label for="myFName">*First Name:</label>
+<input id="myFName" name="myFName" required="" type="text"/>
+<label for="myLName">*Last Name:</label>
+<input id="myLName" name="myLName" required="" type="text"/>
+<label for="myEmail">*E-mail:</label>
+<input id="myEmail" name="myEmail" required="" type="email"/>
+<label for="myPhone">Phone:</label>
+<input id="myPhone" name="myPhone" type="tel"/>
+<label for="myArrival">Arrival Date:</label>
+<input id="myArrival" name="myArrival" type="date"/>
+<label for="myNights">Nights:</label>
+<input id="myNights" max="14" min="1" name="myNights" type="number"/>
+<label for="myComments">*Comments:</label>
+<textarea cols="20" id="myComments" name="myComments" required="" rows="2"></textarea>
+<input type="submit" value="Submit Request"/>
+</form>
+</main>
+<footer>
+      Copyright © 2026 Pacific Trails Resort<br/>
+<a href="mailto:yourfirstname@yourlastname.com">yourfirstname@yourlastname.com</a>
+</footer>
+</div>
+</body>
+</html>

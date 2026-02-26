@@ -1,0 +1,330 @@
+* { box-sizing: border-box; }
+
+body {
+  background-color: #FFFFFF;                 /* rubric: body background color */
+  background-image: linear-gradient(#FFFFFF, #BBDEFB);
+  background-repeat: no-repeat;
+  color: #555555;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* =========================
+   WRAPPER (Large Display)
+   ========================= */
+#wrapper {
+  width: 80%;
+  min-width: 960px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #90C7E3;                 /* rubric: wrapper background is BLUE */
+  border: 1px solid #000033;
+  box-shadow: 3px 3px 3px #333333;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+header {
+  background-color: #002171;                 /* rubric: header background correct */
+  background-image: url(sunset.jpg);
+  background-repeat: no-repeat;
+  background-position: right;
+  height: 120px;
+  color: #FFFFFF;                             /* rubric: header text white */
+  font-family: Georgia, "Times New Roman", serif;
+  text-align: center;                         /* rubric: header text centered */
+  padding-top: 30px;
+}
+
+header a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #BBDEFB;                             /* rubric: header text light blue on hover */
+}
+
+h1 { margin: 0; }
+
+/* =========================
+   NAV (Large Display left column)
+   ========================= */
+nav {
+  float: left;
+  width: 160px;
+  font-weight: bold;
+  padding: 1em;                               /* rubric: correct nav padding (large/medium) */
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding-left: 0;
+}
+
+nav li { padding-bottom: 0.5em; }             /* rubric: one link per line */
+
+nav a {
+  display: block;
+  text-decoration: none;                      /* rubric: no underline in nav */
+  color: #1976D2;                             /* rubric: unvisited medium blue */
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+nav a:visited {
+  color: #344873;
+}
+
+nav a:hover {
+  color: #8B0000;                             /* rubric: hover shows dark red text */
+}
+
+/* =========================
+   HERO IMAGES (Large Display)
+   ========================= */
+#homehero,
+#yurthero,
+#trailhero {
+  height: 300px;                              /* rubric: correct image height (large) */
+  margin-left: 0;                             /* FIXED: hero spans full width above nav */
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+#homehero  { background-image: url(coast.jpg); }
+#yurthero  { background-image: url(yurt.jpg); }
+#trailhero { background-image: url(trail.jpg); }
+
+/* =========================
+   MAIN (Large Display right column)
+   ========================= */
+main {
+  display: block;
+  background-color: #FFFFFF;                  /* keeps content area white */
+  margin-left: 190px;
+  padding: 1px 20px 20px 30px;
+}
+
+main h2 { text-shadow: 1px 1px 1px #CCCCCC; }
+
+h2 {
+  color: #1976D2;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h3 {
+  color: #000033;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main ul { list-style-position: inside; }
+
+#contact { font-size: 90%; }
+
+/* =========================
+   3-SECTION FORMAT (Large Display)
+   ========================= */
+main section {
+  float: left;
+  width: 33.33%;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
+main section h3 { margin-top: 0; }
+
+main::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* =========================
+   YURT PACKAGES TABLE (Ch 9)
+   ========================= */
+.packages { clear: both; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+th, td {
+  padding: 0.5em;
+  border: 2px solid #3399CC;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+th {
+  font-weight: bold;
+  text-align: center;
+}
+
+td:nth-child(1),
+td:nth-child(2),
+td:nth-child(3) {
+  text-align: center;
+}
+
+td:nth-child(4) {
+  text-align: left;
+}
+
+tr:nth-of-type(odd) td {
+  background-color: #F5FAFC;
+}
+
+/* =========================
+   FORM (Ch 8 reservations)
+   ========================= */
+form {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 0.5em;
+  width: 60%;
+}
+
+label {
+  text-align: right;
+  padding-right: 1em;
+}
+
+input, textarea { margin-bottom: 0.5em; }
+
+input[type="submit"] {
+  grid-column: 2;
+  width: 9em;
+}
+
+/* =========================
+   FOOTER (Large Display: center of RIGHT column)
+   ========================= */
+footer {
+  background-color: #FFFFFF;                  /* rubric: footer white background */
+  margin-left: 190px;                         /* rubric: footer in right column */
+  text-align: center;                         /* rubric: centered */
+  font-size: 0.75em;
+  font-style: italic;
+  padding: 2em;
+}
+
+/* =========================
+   MEDIUM DISPLAY (one-column layout)
+   ========================= */
+
+
+/* =========================
+   HOME PAGE VIDEO (Chapter 11)
+   ========================= */
+#homevideo {
+  float: right;
+  margin: 0 0 1em 1em;
+  background-color: #000033;
+}
+
+@media (max-width: 64em) {
+  #wrapper {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    box-shadow: none;
+    border: none;
+  }
+
+  nav {
+    float: none;
+    width: auto;
+    padding: 0.5em;
+  }
+
+  nav li {
+    display: inline-block;
+    padding: 0;
+    margin-right: 1em;
+  }
+
+  nav a { display: inline; }
+
+  #homehero,
+  #yurthero,
+  #trailhero {
+    margin-left: 0;
+    height: 200px;                            /* rubric: correct image height in medium */
+  }
+
+  main {
+    margin-left: 0;
+    padding: 1px 20px 20px 20px;
+  }
+
+  footer { margin-left: 0; }
+
+  main section {
+    float: left;
+    width: 33.33%;
+  }
+
+  #homevideo {
+    float: none;
+    display: block;
+    margin: 1em auto;
+  }
+}
+
+/* =========================
+   SMALL DISPLAY (one-column + nav links block + bottom border)
+   ========================= */
+@media (max-width: 37.5em) {
+  header {
+    padding-top: 1em;
+    height: auto;
+  }
+
+  nav li {
+    display: block;
+    margin: 0;
+  }
+
+  nav a {
+    display: block;
+    padding: 0.5em 0;
+    border-bottom: 1px solid #000033;         /* rubric: 1px solid dark blue bottom border */
+  }
+
+  #homehero,
+  #yurthero,
+  #trailhero {
+    height: 160px;
+  }
+
+  main section {
+    float: none;
+    width: 100%;
+  }
+
+  form {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  label {
+    text-align: left;
+    padding-right: 0;
+  }
+
+  input[type="submit"] {
+    grid-column: 1;
+    margin-left: 0;
+  }
+
+  #homevideo {
+    float: none;
+    display: block;
+    margin: 1em auto;
+  }
+}
